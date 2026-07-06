@@ -1,3 +1,5 @@
+<img width="953" height="192" alt="Captura de pantalla 2026-07-06 014439" src="https://github.com/user-attachments/assets/b46b1aba-1ea4-49ce-b92b-bbfdb4d11b9b" />
+
 # Proyecto Final QA Automation - by Carita Steven
 
 ## Proposito del proyecto
